@@ -1,0 +1,270 @@
+.cbc{
+
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    width: 100%;
+}
+body{
+    margin: 0;
+}
+.hero{
+    position: relative;
+}
+.hero h1{
+    position: absolute;
+    top: 40px;
+    left: 80px;
+    color: white;
+    font-size: 50px;
+}
+.acc{
+    color:gold;
+}
+.hero p{
+position: absolute;
+top: 30px;
+left: 80px;
+color: gold;
+font-size: 25px;
+}
+.ttt{
+    position: absolute;
+    top: 140px;
+    left: 80px;
+
+    
+
+}
+.kkk{
+    position: absolute;
+    top:140px;
+    left: 190px;
+    
+}
+.yyy{
+    position: absolute;
+    top: 180px;
+    left: 80px;
+}
+.ios{
+    background-color: gold;
+    width: 180px;
+    height: 40px;
+    border-radius: 20px;
+    position: absolute;
+    top: 230px;
+    left: 80px;
+    border: none;
+    outline: none;
+
+}
+
+.uuu{
+    position: absolute;
+    left: 1180px;
+    font-size: 25px;
+    letter-spacing: 2px;
+    top:20px;
+    color: white;
+}
+.rrr{
+    position: absolute;
+    left: 1250px;
+    font-size:15px ;
+    top: 50px;
+    color: white;
+    
+}
+.emogi{
+    font-size: 20px;
+}
+.qqq{
+    width: 250px;
+    height: 40px;
+    position: absolute;
+    left: 280px;
+    top: 310px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    
+    
+}
+.aaa{
+    position: absolute;
+    left: 530px;
+    top: 310px;
+    width:250px ;
+    height: 40px;
+    font-size: 15px;
+    text-align: center;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+    
+    
+    
+
+}
+.zzz{
+    position: absolute;
+    left: 780px;
+    width:250px ;
+    height:40px ;
+    top:310px ;
+    background-color: white;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    background: white;
+    padding: 12px 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+
+}
+.ccc{
+    position: absolute;
+    left: 1050px;
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    top: 312px;
+    background-color: rgb(4, 4, 87);
+    color: white;
+    border: none;
+    outline: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    
+    
+
+}
+.nnn{
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    background:white;
+    padding: 12px 20px;
+    width: 880px;
+    margin-left: 250px;
+    margin-top: -105px;
+    height: 35px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    
+
+}
+.sss{
+    position: absolute;
+    left: 550px;
+    top: 365px;
+}
+.line{
+    color: gold;
+    position: absolute;
+    left: 630px;
+}
+.ppp{
+    position: absolute;
+    left: 300px;
+    top: 420px;
+    border-radius: 10px;
+}
+.bbb{
+    position: absolute;
+    left: 320px;
+    top: 550px;
+}
+.abc{
+    position: absolute;
+    left:320px ;
+    top:575px ;
+}
+.puu{
+    position: absolute;
+    left: 540px;
+    top:420px ;
+    border-radius: 10px;
+}
+.acd{
+    position: absolute;
+    left: 557px;
+    top: 550px;
+}
+.j1{
+    position: absolute;
+    top: 25px;
+    left: 400px;
+z-index: 1000;
+
+}
+a{
+    text-decoration: none;
+}
+.rtr{
+    position: absolute;
+    left: 1070px;
+    top: 21px;
+    background-color: gold;
+    border-radius: 20px;
+    height: 30px;
+    border: none;
+    outline: none;
+}
+.bhk{
+    position: absolute;
+    left: 557px;
+    top: 575px;
+}
+.psu{
+    position: absolute;
+    left: 780px;
+    top: 420px;
+    border-radius: 10px;
+
+}
+.olo{
+   position: absolute;
+   left: 800px;
+   top: 550px; 
+}
+.eee{
+   position: absolute;
+   left: 800px;
+   top: 575px;
+
+
+}
+.klk{
+    position: absolute;
+    left:1020px ;
+    top: 420px;
+    border-radius: 10px;
+}
+.uyu{
+    position: absolute;
+    left: 1036px;
+    top: 550px;
+}
+.qwq{
+    position: absolute;
+    left: 1035px;
+    top: 575px;
+}
+.vvv{
+    position: absolute;
+    top: 420px;
+    border-radius: 10px;
+    left: 54px;
+}
+    .vbvn{
+        position:absolute;
+        left: 67px;
+        top: 550px;
+    }
+    .img{
+        position: absolute;
+        left: 67px;
+        top: 575px;
+    }
+    

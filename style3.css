@@ -1,0 +1,608 @@
+.cbc{
+ object-fit: cover;
+ display: block;
+ width: 100%;  
+}
+body{
+    margin: 0;
+}
+.hero{
+    position: relative;
+}
+.acc{
+   position: absolute; 
+   top: 30px;
+   left: 70px;
+   font-size: 50px;
+
+}
+.cvc{
+    position: absolute;
+    top: 107px;
+    left:70px ;
+    font-size: 20px;
+}
+.ttt{
+    position: absolute;
+    top: 22px;
+    left: 70px;
+    font-size:20px ;
+}
+.hhh{
+    position:absolute;
+    left: 1180px;
+    top: 10px;
+    font-size: 25px;
+    letter-spacing: 2px;
+
+}
+.ddd{
+    position: absolute;
+    top: 35px;
+    font-size: 15px;
+    left: 50px;
+}
+.jjj{
+    position: absolute;
+    
+}
+.j1{
+    position: absolute;
+    top: 20px;
+    left: 350px;
+    z-index: 1000;
+
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.ppp{
+    position: absolute;
+    top:3px ;
+    background-color:gold;
+    border: none;
+    outline: none;
+    right: 150px;
+    height: 30px;
+    border-radius: 10px;
+    width: 96px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+.mnm{
+    position: absolute;
+    top: 175px;
+    right:860px;
+    height: 60px;
+    display: block;
+    border: none;
+    font-size: 16px;
+    outline: none;
+    width: 370px;
+
+}
+
+.date{
+    width: 250px;
+    height: 45px;
+    border: none;
+    padding: 0 15px;
+    font-size: 16px;
+    outline: none;
+    position: absolute;
+    right: 610px;
+    top: 175px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.lll{
+    position: absolute;
+    right:700px ;
+    font-size: 10px;
+}
+.trt{
+    width: 160px;
+    height: 45px;
+    position: absolute;
+    top: 175px;
+    right: 450px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.budget{
+    width: 160px;
+    height: 45px;
+    position: absolute;
+    top: 175px;
+    right: 290px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.tech{
+    position: absolute;
+    top: 175px;
+    right:90px ;
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    background-color:#2D2E9F;
+    color: white;
+    border: none;
+    outline: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.kkk{
+    position: absolute;
+    right: 860px;
+    width:250px ;
+    height: 45px;
+    top: 175px;
+    padding: 0 15px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.all{
+    border: 1px solid white;
+    width: 1100px;
+    height: 70px;
+    position: absolute;
+    right: 50px;
+    top: 150px;
+    border-radius: 12px;
+    padding: 15px;}
+    
+    
+    .p1{
+        position: absolute;
+        top: 270px;
+        border-radius:10px ;
+        right: 1080px;
+    }
+    .mat{
+        position: absolute;
+        top: 280px;
+        left: 207px;
+        font-size: 20px;
+    }
+    .mop{
+        position: absolute;
+        top: 290px;
+        left:200px ;
+    }
+    .toot{
+        position: absolute;
+        top:310px ;
+        left: 200px;
+    }
+    .talk{
+        position: absolute;
+        left: 205px;
+        top:347px ;
+        font-size: 14px;
+    }
+    .abc{
+        position: absolute;
+        left: 205px;
+        top: 370px;
+        font-size: 13px;
+    }
+    .rrr{position: absolute;
+        font-size:13px ;
+        left: 325px;
+        top:335px ;
+    }
+    .dollar{
+        position: absolute;
+        font-size: 20px;
+        left: 205px;
+        top: 400px;
+    }
+    .book{
+        position: absolute;
+        left: 300px;
+        top:400px ;
+        background-color: gold;
+        border-radius: 10px;
+        height: 30px;
+        border: none;
+        outline: none;
+        width: 90px;
+    }
+    .bbb{
+        border-style: outset;
+        border-color:white;
+        width: 220px;
+        height: 159px;
+        margin-left: 196px;
+        margin-top: 80px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        border-radius: 10px;
+        border: none;
+        outline: none;
+
+    }
+    .p2{
+        position: absolute;
+        left: 430px;
+        top: 278px;
+        border-radius: 10px;
+    }
+    .wrt{
+        position: absolute;
+        left: 625px;
+        top: 280px;
+        font-size: 20px;
+    }
+    .gr{
+        position: absolute;
+        left: 620px;
+        top: 290px;
+    }
+    .hjh{
+        position: absolute;
+        left:620px ;
+        top:310px ;
+    }
+    .ott{
+        position: absolute;
+        left:627px ;
+        top: 348px;
+        font-size: 14px;
+    }
+    .eee{
+        position: absolute;
+        left: 745px;
+        top:338px ;
+        font-size: 13px;
+    }
+    .vvv{
+        position: absolute;
+        left: 625px;
+        top:370px ;
+        font-size: 13px;
+    }
+    .uru{
+        position: absolute;
+        top: 400px;
+        font-size: 20px;
+        left: 625px;
+    }
+    .booking{
+        position: absolute;
+        left: 730px;
+        top:400px ;
+        background-color: gold;
+        border-radius: 10px;
+        height: 30px;
+        border: none;
+        outline: none;
+        width: 90px;
+    }
+    .mkm{
+border-style: outset;
+border-color: white;
+width: 220px;
+height: 159px;
+margin-left: 611px;
+margin-top: -160px;
+border-radius: 10px;
+border: none;
+outline: none;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15)
+    }
+    .sks{
+        position: absolute;
+        left: 850px;
+        border-radius: 10px;
+        top: 278px;
+    }
+    .Bali{
+        position: absolute;
+        left:1040px ;
+        top: 280px;
+        font-size: 20px;
+    }
+    .indo{
+        position: absolute;
+        left:1036px ;
+        top:290px ;
+        font-size: 17px;
+    }
+    .time{
+        position: absolute;
+        left: 1036px;
+        top:310px;
+        font-size: 17px;
+    }
+    .nbn{
+        position: absolute;
+        left: 1041px;
+        top: 348px;
+        font-size: 14px;
+
+    }
+.p7{
+    position: absolute;
+    left: 1168px;
+    top: 338px;
+    font-size: 13px;
+}
+.jju{
+    position: absolute;
+    left:1040px ;
+    top:371px ;
+    font-size: 13px;
+}
+.money{
+    position: absolute;
+    left:1040px ;
+    top:400px ;
+    font-size: 20px;
+}
+.R1{
+    position: absolute;
+    left:1153px ;
+    top:400px ;
+    background-color: gold;
+        border-radius: 10px;
+        height: 30px;
+        border: none;
+        outline: none;
+        width: 90px;
+
+}
+.ooo{
+    border-style: outset;
+    border-color: white;
+    width: 228px;
+    height: 161px;
+    margin-left: 1032px;
+    margin-top: -163px;
+    font-size: 13px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.hhu{
+    position: absolute;
+    top: 450px;
+    left: 15px;
+    border-radius: 10px;
+}
+.lolo{
+    position: absolute;
+    left: 210px;
+    font-size: 20px;
+    top:450px ;
+
+}
+.hi{
+    position: absolute;
+    left: 203px;
+    top: 460px;
+    font-size: 17px;
+}
+.ok{
+    position: absolute;
+    left:203px ;
+    top:480px ;
+    font-size: 17px;
+}
+.bold{
+    position: absolute;
+    left:210px ;
+    top:516px;
+    font-size: 14px;
+}
+.ojo{
+    position: absolute;
+    left:336px ;
+    top:504px ;
+    font-size: 13px;
+}
+.sts{
+    position: absolute;
+    left:208px ;
+    top:548px ;
+    font-size: 13px;
+}
+.poll{
+    position: absolute;
+    left: 208px;
+    top: 580px;
+    font-size: 20px;
+
+}
+.kyu{
+    position: absolute;
+    left: 300px;
+    top:580px ;
+    background-color: gold;
+    border-radius: 10px;
+    height: 30px;
+        border: none;
+        outline: none;
+        width: 90px;
+}
+.tyt{
+    border-style: outset;
+    border-color: white;
+    width: 222px;
+    height: 165px;
+    margin-left: 197px;
+    margin-top: 15px;
+    font-size: 13px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.img1{
+    position: absolute;
+    left: 432px;
+    top: 450px;
+    border-radius: 10px;
+}
+.swiss{
+    position: absolute;
+    left: 627px;
+    top:450px ;
+    font-size: 20px;
+}
+.swiz{
+    position: absolute;
+    left: 623px;
+    top:460px ;
+    font-size: 17px;
+}
+.img2{
+    position: absolute;
+    left:623px ;
+    top:480px ;
+    font-size: 17px;
+}
+.img3{
+    position: absolute;
+    left:630px ;
+    top:520px ;
+    font-size: 14px;
+}
+.img4{
+    position: absolute;
+    left:755px ;
+    top:510px ;
+    font-size: 13px;
+}
+.uyi{
+    position: absolute;
+    left: 630px;
+    top: 548px;
+    font-size: 13px;
+}
+.momo{
+    position: absolute;
+    left: 630px;
+    top:580px ;
+    font-size: 20px;
+
+}
+.mike{
+    border-style: outset;
+    border-color: white;
+    border-radius: 10px;
+    width: 222px;
+    height: 165px;
+    border: none;
+    outline: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    margin-left: 610px;
+    margin-top: -170px;
+
+}
+.bt{
+   background-color: gold;
+    border-radius: 10px;
+    height: 30px;
+        border: none;
+        outline: none;
+        width: 90px;
+        position: absolute;
+        top: 570px;
+        left: 725px;
+
+}
+.hello{
+    position: absolute;
+    left: 850px;
+    top: 448px;
+    border-radius: 10px;
+}
+.paris{
+    position: absolute;
+    left:1040px ;
+    top:448px ;
+    font-size: 20px;
+}
+.france{
+    position: absolute;
+    left: 1037px;
+    top: 460px;
+    font-size: 17px;
+}
+.zzv{
+    position: absolute;
+    left: 1037px;
+    top: 479px;
+    font-size: 17px;
+}
+.wh{
+    position: absolute;
+    left:1044px ;
+    top:520px;
+    font-size: 14px;
+}
+.rev{
+    position: absolute;
+    left: 1170px;
+    top: 510px;
+    font-size: 13px;
+}
+.sde{
+    position: absolute;
+    left: 1044px;
+    top:540px ;
+    font-size: 13px;
+}
+.ert{
+    position: absolute;
+    left: 1044px;
+    top: 570px;
+    font-size: 20px;
+}
+.fast{
+    position: absolute;
+    left: 1160px;
+    top:570px ;
+    border: none;
+    outline: none;
+    background-color: gold;
+    border-radius: 10px;
+    width: 90px;
+    height: 30px;
+}
+.final{
+    border-style: outset;
+    border-color: white;
+    border: none;
+    outline: none;
+    width: 229px;
+    height: 165px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    margin-left: 1032px;
+    margin-top: -167px;
+    
+}
+.uuio{
+    position: absolute;
+    top: 240px;
+    left: 550px;
+    font-size: 24px;
+    
+    
+}
+.yellow{
+    position: absolute;
+    top:187px;
+    left: 595px;
+    font-size: 40px;
+
+}
+    

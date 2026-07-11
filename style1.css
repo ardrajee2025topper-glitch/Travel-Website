@@ -1,0 +1,98 @@
+body{
+    background-image:url(sean-oulashin-KMn4VEeEPR8-unsplash.jpg) ;
+    background-repeat: no-repeat;
+    background-size: 1400px;
+}
+.cbc{
+    letter-spacing: 4px;
+    margin-left: 45px;
+}
+.acc{
+    font-size: 20px;
+    margin-left: 30px;
+}
+
+.j1{
+margin-left: 500px;
+margin-top: -50px;
+z-index: 1000;
+
+}
+a{
+    text-decoration: none;
+}
+.akk{
+    margin-top: 130px;
+    font-size: 60px;
+    letter-spacing: 4px;
+}
+.ttt{
+    font-size:60px ;
+    letter-spacing:2px;
+    margin-top:-70px;
+
+}
+.lll{
+    margin-left: 490px;
+    margin-top: -40px;
+}
+.rrr{
+    margin-left: 500px;
+    font-size: 20px;
+}
+.hhh{
+    margin-left: 550px;
+}
+.emogi{
+    font-size: 40px;
+}
+.pop{
+    margin-left: 540px;
+    width: 230px;
+    height: 40px;
+    background-color: rgb(3, 3, 59);
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    
+}
+.sss{
+    margin-left: 450px;
+}
+.footer{
+    background: linear-gradient(to right,#02245f,#02274b);
+    height: 68px;
+    width: 1300px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;/*horizontal center*/
+    align-items: center;/*
+    vertical center*/
+    padding: 10px;
+    margin-left: 17px;
+
+    
+    
+
+}
+.ggg{
+    margin-left: 130px;
+
+    
+}
+.yyy{
+    margin-right: 70px;
+
+}
+.sticker{
+    font-size: 30px;
+    margin-left: 30px;
+    
+}
+.eee{
+    font-size: 15px;
+}
+.tato{
+    font-size: 30px;
+}
